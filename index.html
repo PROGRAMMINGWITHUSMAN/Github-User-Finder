@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="shortcut icon"
+      href="assets/imgs/Favicon.png"
+      type="image/x-icon"
+    />
+    <title>Github-User-Finder</title>
+  </head>
+  <body>
+    <div class="main">
+      <div class="title">
+        <p>Github User Finder</p>
+      </div>
+      <div class="main-input">
+        <div class="input">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input
+            type="text"
+            id="input"
+            placeholder="Search Github Username..."
+          />
+          <button type="submit" id="btn">Search</button>
+        </div>
+      </div>
+
+      <div class="main-two">
+        <div class="main-info">
+          <div class="section-1">
+            <div class="img">
+              <img id="img" src="assets/imgs/PP.png" alt="" />
+            </div>
+            <div class="user-info">
+              <div class="names">
+                <p id="name">
+                  <a
+                    target="_blank"
+                    href="https://github.com/PROGRAMMINGWITHUSMAN"
+                    id="Actualname"
+                    >PROGRAMMINGWITHUSMAN</a
+                  >
+                </p>
+                <p id="joined">Joined 2024-02-27</p>
+              </div>
+              <div class="username">
+                <p id="username">@PROGRAMMINGWITHUSMAN</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bio">
+            <p id="bio">
+              Frontend Developer | Skilled in HTML, CSS & JavaScript | Currently
+              learning React to build dynamic websites | Passionated about
+              coding
+            </p>
+          </div>
+
+          <div class="user-repos">
+            <div class="repo same">
+              <p>Repositories:</p>
+              <span id="repo">65</span>
+            </div>
+            <div class="followers same">
+              <p>Followers:</p>
+              <span id="followers">3</span>
+            </div>
+            <div class="following same">
+              <p>Following:</p>
+              <span id="following">2</span>
+            </div>
+          </div>
+          <div class="links">
+            <div class="location link-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <p id="location">Pakistan</p>
+            </div>
+            <div class="twitter link-item">
+              <i class="fa-brands fa-twitter"></i>
+              <p id="twitter">Not Available</p>
+            </div>
+            <div class="location link-item">
+              <i class="fa-solid fa-building"></i>
+              <p id="building">Not Available</p>
+            </div>
+            <div class="location link-item">
+              <i class="fa-solid fa-link"></i>
+              <p id="blog">Not Available</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
